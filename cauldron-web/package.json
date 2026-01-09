@@ -12,12 +12,12 @@
   "dependencies": {
     "d3": "^5.12.0",
     "jquery": "^3.4.1",
-    "handsontable": "^6.2.2",
+    "handsontable": "^16.2.0",
     "file-saver": "^2.0.2",
     "material-icons": "^0.3.1",
     "normalize.css": "^8.0.1",
     "jstree": "^3.3.8",
-    "katex": "^0.11.1"
+    "katex": "^0.16.27"
   },
   "devDependencies": {
     "@babel/core": "^7.6.2",
@@ -32,7 +32,7 @@
     "eslint-plugin-import": "^2.18.2",
     "file-loader": "^4.2.0",
     "mini-css-extract-plugin": "^0.8.0",
-    "node-sass": "^4.12.0",
+    "node-sass": "^9.0.0",
     "sass-loader": "^8.0.0",
     "style-loader": "^1.0.0",
     "webpack": "^4.41.0",
